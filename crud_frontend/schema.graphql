@@ -1,0 +1,42 @@
+"""
+Date (isoformat)
+"""
+scalar Date
+
+type Mutation {
+  createUser(data: UserInput!): UserType!
+  updateUser(id: Int!, data: UserUpdateInput!): UserType
+  deleteUser(id: Int!): Boolean!
+}
+
+type Query {
+  users(search: String = null): [UserType!]!
+  user(id: Int!): UserType
+}
+
+input UserInput {
+  username: String!
+  email: String!
+  firstName: String!
+  lastName: String!
+  dateOfBirth: Date = null
+}
+
+type UserType {
+  id: ID!
+  username: String!
+  email: String!
+  firstName: String!
+  lastName: String!
+  dateOfBirth: Date
+  createdAt: String!
+  updatedAt: String!
+}
+
+input UserUpdateInput {
+  username: String = null
+  email: String = null
+  firstName: String = null
+  lastName: String = null
+  dateOfBirth: Date = null
+}

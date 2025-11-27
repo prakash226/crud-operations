@@ -1,0 +1,11 @@
+# Database
+db.sqlite3
+
+# Environment/Virtual Environment
+env/
+.venv/
+venv/
+
+# Python compiled files
+*.pyc
+__pycache__/
