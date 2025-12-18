@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<6b8dd50469c0725b0ec32abd23fa0fb7>>
+ * @generated SignedSource<<0a5ac603031ddd0b2f690beeb71c8079>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -82,6 +82,13 @@ return {
             "alias": null,
             "args": null,
             "kind": "ScalarField",
+            "name": "email",
+            "storageKey": null
+          },
+          {
+            "alias": null,
+            "args": null,
+            "kind": "ScalarField",
             "name": "firstName",
             "storageKey": null
           },
@@ -96,7 +103,7 @@ return {
             "alias": null,
             "args": null,
             "kind": "ScalarField",
-            "name": "email",
+            "name": "createdAt",
             "storageKey": null
           },
           {
@@ -105,6 +112,34 @@ return {
             "kind": "ScalarField",
             "name": "dateOfBirth",
             "storageKey": null
+          },
+          {
+            "alias": null,
+            "args": null,
+            "kind": "ScalarField",
+            "name": "city",
+            "storageKey": null
+          },
+          {
+            "alias": null,
+            "args": null,
+            "kind": "ScalarField",
+            "name": "state",
+            "storageKey": null
+          },
+          {
+            "alias": null,
+            "args": null,
+            "kind": "ScalarField",
+            "name": "country",
+            "storageKey": null
+          },
+          {
+            "alias": null,
+            "args": null,
+            "kind": "ScalarField",
+            "name": "likesCount",
+            "storageKey": null
           }
         ],
         "storageKey": null
@@ -112,12 +147,12 @@ return {
     ]
   },
   "params": {
-    "cacheID": "bf8ab2e90d0dbc9334087da81ac85986",
+    "cacheID": "6514183bd6760f456f7285b0176f2e9b",
     "id": null,
     "metadata": {},
     "name": "CreateUserMutation",
     "operationKind": "mutation",
-    "text": "mutation CreateUserMutation(\n  $data: UserInput!\n) {\n  createUser(data: $data) {\n    ...UserCard_user\n    id\n  }\n}\n\nfragment UserCard_user on UserType {\n  id\n  username\n  firstName\n  lastName\n  email\n  dateOfBirth\n}\n"
+    "text": "mutation CreateUserMutation(\n  $data: UserInput!\n) {\n  createUser(data: $data) {\n    ...UserCard_user\n    id\n  }\n}\n\nfragment UserCard_user on UserType {\n  id\n  username\n  email\n  firstName\n  lastName\n  createdAt\n  dateOfBirth\n  city\n  state\n  country\n  likesCount\n}\n"
   }
 };
 })();

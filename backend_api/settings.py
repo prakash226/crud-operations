@@ -40,6 +40,8 @@ INSTALLED_APPS = [
     'crud',
     'strawberry.django',
     'corsheaders',
+    'authapp',
+    'plans',
 ]
 
 MIDDLEWARE = [

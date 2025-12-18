@@ -1,0 +1,24 @@
+@import "@/styles/variables.scss";
+@import "@/styles/mixins.scss";
+
+.container {
+  @include card;
+  max-width: 500px;
+  margin: 20px auto;
+  background: white;
+}
+
+.input {
+  margin-bottom: 15px;
+}
+
+.noText {
+  color: #6c757d;
+  font-style: bold;
+}
+
+.noResults {
+  padding: 10px;
+  background: #fff3f3;
+  border-left: 4px solid #ff6b6b;
+}

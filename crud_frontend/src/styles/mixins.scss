@@ -1,0 +1,21 @@
+@mixin card {
+  background: white;
+  padding: 20px;
+  border-radius: $card-radius;
+  box-shadow: $shadow-light;
+}
+
+@mixin center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+
+@mixin full-width-btn {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  font-weight: 500;
+}

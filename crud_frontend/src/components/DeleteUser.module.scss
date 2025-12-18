@@ -1,0 +1,21 @@
+@import "@/styles/variables.scss";
+@import "@/styles/mixins.scss";
+
+.deleteContainer {
+  @include card;
+  border-left: 5px solid $danger-color;
+  max-width: 450px;
+  margin: auto;
+
+  button {
+    @include full-width-btn;
+    background-color: $danger-color;
+    color: white;
+  }
+}
+
+.warningText {
+  color: $danger-color;
+  font-weight: 600;
+  margin-bottom: 10px;
+}

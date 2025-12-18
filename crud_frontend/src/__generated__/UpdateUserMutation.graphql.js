@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<73b0841604c3ec9ec1e815f86b891f1d>>
+ * @generated SignedSource<<5afc7b5530d570c324f9669eee6412bc>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -96,6 +96,13 @@ return {
             "alias": null,
             "args": null,
             "kind": "ScalarField",
+            "name": "email",
+            "storageKey": null
+          },
+          {
+            "alias": null,
+            "args": null,
+            "kind": "ScalarField",
             "name": "firstName",
             "storageKey": null
           },
@@ -110,7 +117,7 @@ return {
             "alias": null,
             "args": null,
             "kind": "ScalarField",
-            "name": "email",
+            "name": "createdAt",
             "storageKey": null
           },
           {
@@ -119,6 +126,34 @@ return {
             "kind": "ScalarField",
             "name": "dateOfBirth",
             "storageKey": null
+          },
+          {
+            "alias": null,
+            "args": null,
+            "kind": "ScalarField",
+            "name": "city",
+            "storageKey": null
+          },
+          {
+            "alias": null,
+            "args": null,
+            "kind": "ScalarField",
+            "name": "state",
+            "storageKey": null
+          },
+          {
+            "alias": null,
+            "args": null,
+            "kind": "ScalarField",
+            "name": "country",
+            "storageKey": null
+          },
+          {
+            "alias": null,
+            "args": null,
+            "kind": "ScalarField",
+            "name": "likesCount",
+            "storageKey": null
           }
         ],
         "storageKey": null
@@ -126,12 +161,12 @@ return {
     ]
   },
   "params": {
-    "cacheID": "b31a97af711045f5a4e09f472ab16556",
+    "cacheID": "2e418cd68b0d8f1813c4c932b438158f",
     "id": null,
     "metadata": {},
     "name": "UpdateUserMutation",
     "operationKind": "mutation",
-    "text": "mutation UpdateUserMutation(\n  $id: Int!\n  $data: UserUpdateInput!\n) {\n  updateUser(id: $id, data: $data) {\n    ...UserCard_user\n    id\n  }\n}\n\nfragment UserCard_user on UserType {\n  id\n  username\n  firstName\n  lastName\n  email\n  dateOfBirth\n}\n"
+    "text": "mutation UpdateUserMutation(\n  $id: Int!\n  $data: UserUpdateInput!\n) {\n  updateUser(id: $id, data: $data) {\n    ...UserCard_user\n    id\n  }\n}\n\nfragment UserCard_user on UserType {\n  id\n  username\n  email\n  firstName\n  lastName\n  createdAt\n  dateOfBirth\n  city\n  state\n  country\n  likesCount\n}\n"
   }
 };
 })();

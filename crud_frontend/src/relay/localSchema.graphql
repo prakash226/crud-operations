@@ -1,0 +1,14 @@
+# extend type Query {
+#   plans: [Plan!]!
+# }
+
+# type Plan {
+#   id: ID!
+#   name: String!
+# }
+
+# extend type Mutation {
+#   createPlan(name: String!): Plan
+#   updatePlan(id: ID!, name: String!): Plan
+#   deletePlan(id: ID!): ID
+# }

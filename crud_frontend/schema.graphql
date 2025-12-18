@@ -1,17 +1,374 @@
+# """
+# Date (isoformat)
+# """
+# scalar Date
+
+# type Mutation {
+#   createUser(data: UserInput!): UserType!
+#   updateUser(id: Int!, data: UserUpdateInput!): UserType
+#   deleteUser(id: Int!): Boolean!
+# }
+
+# type Query {
+#   users(search: String = null): [UserType!]!
+#   user(id: Int!): UserType
+# }
+
+# input UserInput {
+#   username: String!
+#   email: String!
+#   firstName: String!
+#   lastName: String!
+#   dateOfBirth: Date = null
+# }
+
+# type UserType {
+#   id: ID!
+#   username: String!
+#   email: String!
+#   firstName: String!
+#   lastName: String!
+#   dateOfBirth: Date
+#   createdAt: String!
+#   updatedAt: String!
+# }
+
+# input UserUpdateInput {
+#   username: String = null
+#   email: String = null
+#   firstName: String = null
+#   lastName: String = null
+#   dateOfBirth: Date = null
+# }
 """
 Date (isoformat)
 """
+# input # scalar Date
+
+# type LoginResponse {
+#   token: String!
+#   userId: String!
+#   expiresAt: String!
+# }
+
+# type Mutation {
+#   createUser(data: UserInput!): UserType!
+#   updateUser(id: Int!, data: UserUpdateInput!): UserType
+#   deleteUser(id: Int!): Boolean!
+#   loginWithGoogle(idTokenStr: String!): LoginResponse!
+# }
+
+# type Query {
+#   users(search: String = null): [UserType!]!
+#   user(id: Int!): UserType
+# }
+
+# input UserInput {
+#   username: String!
+#   email: String!
+#   firstName: String!
+#   lastName: String!
+#   dateOfBirth: Date = null
+# }
+
+# type UserType {
+#   id: ID!
+#   username: String!
+#   email: String!
+#   firstName: String!
+#   lastName: String!
+#   dateOfBirth: Date
+#   createdAt: String!
+#   updatedAt: String!
+# }
+
+# input UserUpdateInput {
+#   username: String = null
+#   email: String = null
+#   firstName: String = null
+#   lastName: String = null
+#   dateOfBirth: Date = null
+# }
+
+# """Date (isoformat)"""
+# scalar Date
+
+# type LoginResponse {
+#   token: String!
+#   userId: String!
+#   expiresAt: String!
+# }
+
+# type Mutation {
+#   createUser(data: UserInput!): UserType!
+#   updateUser(id: Int!, data: UserUpdateInput!): UserType
+#   deleteUser(id: Int!): Boolean!
+#   loginWithGoogle(idTokenStr: String!): LoginResponse!
+# }
+
+# type PageInfo {
+#   hasNextPage: Boolean!
+#   endCursor: String
+# }
+
+# type Query {
+#   users(search: String = null): [UserType!]!
+#   usersConnection(first: Int! = 10, after: String = null): UserConnection!
+#   user(id: Int!): UserType
+# }
+
+# type UserConnection {
+#   edges: [UserEdge!]!
+#   pageInfo: PageInfo!
+# }
+
+# type UserEdge {
+#   node: UserType!
+#   cursor: String!
+# }
+
+# input UserInput {
+#   username: String!
+#   email: String!
+#   firstName: String!
+#   lastName: String!
+#   dateOfBirth: Date = null
+# }
+
+# type UserType {
+#   id: ID!
+#   username: String!
+#   email: String!
+#   firstName: String!
+#   lastName: String!
+#   dateOfBirth: Date
+#   createdAt: String!
+#   updatedAt: String!
+# }
+
+# input UserUpdateInput {
+#   username: String = null
+#   email: String = null
+#   firstName: String = null
+#   lastName: String = null
+#   dateOfBirth: Date = null
+# }
+
+# """Date (isoformat)"""
+# scalar Date
+
+# type LoginResponse {
+#   token: String!
+#   userId: String!
+#   expiresAt: String!
+# }
+
+# type Mutation {
+#   createUser(data: UserInput!): UserType!
+#   updateUser(id: Int!, data: UserUpdateInput!): UserType
+#   deleteUser(id: Int!): Boolean!
+#   loginWithGoogle(idTokenStr: String!): LoginResponse!
+# }
+
+# type PageInfo {
+#   hasNextPage: Boolean!
+#   hasPreviousPage: Boolean!
+#   startCursor: String
+#   endCursor: String
+# }
+
+# type Query {
+#   users(search: String = null): [UserType!]!
+#   usersConnection(first: Int! = 10, after: String = null): UserConnection!
+#   user(id: Int!): UserType
+# }
+
+# type UserConnection {
+#   edges: [UserEdge!]!
+#   pageInfo: PageInfo!
+# }
+
+# type UserEdge {
+#   node: UserType!
+#   cursor: String!
+# }
+
+# input UserInput {
+#   username: String!
+#   email: String!
+#   firstName: String!
+#   lastName: String!
+#   dateOfBirth: Date = null
+# }
+
+# type UserType {
+#   id: ID!
+#   username: String!
+#   email: String!
+#   firstName: String!
+#   lastName: String!
+#   dateOfBirth: Date
+#   createdAt: String!
+#   updatedAt: String!
+# }
+
+# input UserUpdateInput {
+#   username: String = null
+#   email: String = null
+#   firstName: String = null
+#   lastName: String = null
+#   dateOfBirth: Date = null
+# }
+
+# """Date (isoformat)"""
+# scalar Date
+
+# type LoginResponse {
+#   token: String!
+#   userId: String!
+#   expiresAt: String!
+# }
+
+# type Mutation {
+#   createUser(data: UserInput!): UserType!
+#   updateUser(id: Int!, data: UserUpdateInput!): UserType
+#   deleteUser(id: Int!): Boolean!
+#   likeUser(id: Int!, unlike: Boolean! = false): UserType!
+#   loginWithGoogle(idTokenStr: String!): LoginResponse!
+# }
+
+# type PageInfo {
+#   hasNextPage: Boolean!
+#   hasPreviousPage: Boolean!
+#   startCursor: String
+#   endCursor: String
+# }
+
+# type Query {
+#   users(search: String = null): [UserType!]!
+#   usersConnection(first: Int! = 10, after: String = null): UserConnection!
+#   user(id: Int!): UserType
+# }
+
+# type UserConnection {
+#   edges: [UserEdge!]!
+#   pageInfo: PageInfo!
+# }
+
+# type UserEdge {
+#   node: UserType!
+#   cursor: String!
+# }
+
+# input UserInput {
+#   username: String!
+#   email: String!
+#   firstName: String!
+#   lastName: String!
+#   dateOfBirth: Date = null
+#   city: String = null
+#   state: String = null
+#   country: String = null
+# }
+
+# type UserType {
+#   id: ID!
+#   username: String!
+#   email: String!
+#   firstName: String!
+#   lastName: String!
+#   dateOfBirth: Date
+#   createdAt: String!
+#   updatedAt: String!
+#   city: String
+#   state: String
+#   country: String
+#   likesCount: Int!
+# }
+
+# input UserUpdateInput {
+#   username: String = null
+#   email: String = null
+#   firstName: String = null
+#   lastName: String = null
+#   dateOfBirth: Date = null
+#   city: String = null
+#   state: String = null
+#   country: String = null
+# }
+
+"""Date (isoformat)"""
 scalar Date
+
+type LoginResponse {
+  token: String!
+  userId: String!
+  expiresAt: String!
+}
 
 type Mutation {
   createUser(data: UserInput!): UserType!
   updateUser(id: Int!, data: UserUpdateInput!): UserType
   deleteUser(id: Int!): Boolean!
+  likeUser(id: Int!, unlike: Boolean! = false): UserType!
+  loginWithGoogle(idTokenStr: String!): LoginResponse!
+  createPlan(data: PlanInput!): PlanType!
+  updatePlan(id: Int!, data: PlanUpdateInput!): PlanType
+  deletePlan(id: Int!): ID!
+}
+
+type PageInfo {
+  hasNextPage: Boolean!
+  hasPreviousPage: Boolean!
+  startCursor: String
+  endCursor: String
+}
+
+type PlanConnection {
+  edges: [PlanEdge!]!
+  pageInfo: PageInfo!
+}
+
+type PlanEdge {
+  node: PlanType!
+  cursor: String!
+}
+
+input PlanInput {
+  name: String!
+  startDate: Date!
+  endDate: Date!
+}
+
+type PlanType {
+  id: ID!
+  name: String!
+  startDate: Date!
+  endDate: Date!
+  createdAt: String!
+}
+
+input PlanUpdateInput {
+  name: String = null
+  startDate: Date = null
+  endDate: Date = null
 }
 
 type Query {
   users(search: String = null): [UserType!]!
+  usersConnection(first: Int! = 10, after: String = null): UserConnection!
   user(id: Int!): UserType
+  plansConnection(first: Int! = 10, after: String = null, search: String = null): PlanConnection!
+}
+
+type UserConnection {
+  edges: [UserEdge!]!
+  pageInfo: PageInfo!
+}
+
+type UserEdge {
+  node: UserType!
+  cursor: String!
 }
 
 input UserInput {
@@ -20,6 +377,9 @@ input UserInput {
   firstName: String!
   lastName: String!
   dateOfBirth: Date = null
+  city: String = null
+  state: String = null
+  country: String = null
 }
 
 type UserType {
@@ -31,6 +391,10 @@ type UserType {
   dateOfBirth: Date
   createdAt: String!
   updatedAt: String!
+  city: String
+  state: String
+  country: String
+  likesCount: Int!
 }
 
 input UserUpdateInput {
@@ -39,4 +403,8 @@ input UserUpdateInput {
   firstName: String = null
   lastName: String = null
   dateOfBirth: Date = null
+  city: String = null
+  state: String = null
+  country: String = null
 }
+

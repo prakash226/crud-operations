@@ -1,14 +1,12 @@
 "use client";
 
+import AuthGuard from "@/components/AuthGuard";
 import DeleteUser from "@/components/DeleteUser";
 
-export default function DeleteUserPage({ params }) {
-  const { id } = params;
-
+export default function Page() {
   return (
-    <div>
-      <h1>Delete User (ID: {id})</h1>
-      <DeleteUser userId={id} />
-    </div>
+    <AuthGuard>
+      <DeleteUser />
+    </AuthGuard>
   );
 }

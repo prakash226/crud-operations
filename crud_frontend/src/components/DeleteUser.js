@@ -1,7 +1,7 @@
 "use client";
 
 import { deleteUser } from "@/mutations/DeleteUser";
-import styles from "./DeleteUser.module.css";
+import styles from "./DeleteUser.module.scss";
 
 export default function DeleteUser({ userId }) {
   function handleDelete() {
